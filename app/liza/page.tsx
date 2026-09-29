@@ -1,9 +1,3 @@
-import type { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: "Liza Kharabadze × Dan Alves",
-};
-
 const transcript = `LIZA KHARABADZE: How do you want to start? I'm having trouble starting. I have some good ones, some good random questions, but what would you like me to ask in the beginning, like who are you and shit?
 
 DAN ALVES: Whatever you think is best.
