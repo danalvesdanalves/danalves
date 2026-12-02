@@ -3,9 +3,9 @@ import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
-const sharpEarthMono = localFont({
-  src: "./fonts/SharpEarthMono-Bold.otf",
-  variable: "--font-sharp-earth-mono",
+const sharpSerif = localFont({
+  src: "./fonts/SharpSerifTextPE-Bold.otf",
+  variable: "--font-sharp-serif",
   weight: "700",
   style: "normal",
   display: "swap",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={sharpEarthMono.variable}>
+    <html lang="en" className={sharpSerif.variable}>
       <body>
         {children}
         <Analytics />
